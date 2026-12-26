@@ -4,7 +4,10 @@ Card fraud detection you can swim through. Every payment is a fish, fraud is red
 yellow fish are waiting for a person to decide. Behind it: a scoring model with reasons, a rules engine, case work,
 linked-card detection and model management, on a live simulated payment feed.
 
-![Seven days of card payments as a shoal of fish](docs/shoal.jpg)
+**[Try the live demo](https://jay2707.github.io/shoal/)**. It is a recording of the app: what you change is forgotten on
+reload, and scoring your own payments or training a model needs the app itself.
+
+[![Seven days of card payments as a shoal of fish](docs/shoal.jpg)](https://jay2707.github.io/shoal/)
 
 **All payments, people, cards and merchants in the app are simulated.** Nothing here has been tested on a bank's data.
 
